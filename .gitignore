@@ -12,3 +12,6 @@ Thumbs.db
 # Dreamweaver (Sync-Notizen nennen altes Hosting)
 _notes/
 *.LCK
+
+# Sicherungskopien aus Cowork-Sessions (index.bak_HHMMSS.html usw.)
+*.bak_*
